@@ -1,178 +1,201 @@
-
+/* Reset default browser spacing and use border-box sizing everywhere */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-
+ 
+/* Base page styling: font, colors, and minimum full-height */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #ffffff;
-    color: #000000;
-    min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  min-height: 100vh;
 }
-
-
+ 
+/* Top navigation bar: two equal-width columns side by side */
 .top-nav {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-    padding: 0 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 0 10px;
 }
-
+ 
+/* Individual nav link buttons */
 .nav-link {
-    background-color: #555555;
-    color: #ffffff;
-    text-align: center;
-    padding: 12px 0;
-    text-decoration: none;
-    font-size: 1.2rem;
-    font-weight: 500;
+  background-color: #555555;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 0;
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 500;
 }
-
+ 
+/* Darken nav link background on hover */
 .nav-link:hover {
-    background-color: #444444;
+  background-color: #444444;
 }
-
+ 
+/* Hero/banner section container: fixed height, title anchored to the bottom */
 .banner-section {
-    position: relative; 
-    height: 140px;
-    display: flex;
-    justify-content: center;
-    align-items: flex-end; 
-    padding-bottom: 15px;
-    margin-bottom: 25px;
-    overflow: hidden; 
+  position: relative; 
+  height: 140px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; 
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+  overflow: hidden; 
 }
-
+ 
+/* Background image layer sitting behind the banner title
+   (height: 400% makes the image taller than its container, cropped by overflow: hidden) */
 .banner-image-layer {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 400%;
-    background-image: url('banner1.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    z-index: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 400%;
+  background-image: url('banner1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 1;
 }
-
+ 
+/* Banner title text, layered above the background image with a shadow for readability */
 .main-title {
-    font-size: 2rem;
-    font-weight: normal;
-    color: #ffffff;
-    position: relative;
-    z-index: 2;
-    
-    text-shadow: 2px 2px 5px rgba(0,0,0,0.7); 
+  font-size: 2rem;
+  font-weight: normal;
+  color: #ffffff;
+  position: relative;
+  z-index: 2;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7); 
 }
-
+ 
+/* Centered content column with a max width, used to wrap the main page content */
 .content-wrapper {
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 0 20px 40px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px 40px 20px;
 }
-
+ 
+/* Two-column grid used for the alternating image/text "zigzag" layout */
 .zigzag-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    column-gap: 40px;
-    row-gap: 30px;
-    align-items: center;
-    margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 40px;
+  row-gap: 30px;
+  align-items: center;
+  margin-bottom: 40px;
 }
-
+ 
+/* Shared styling for the text blocks in the zigzag layout */
 .info-box {
-    font-size: 1rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-
+ 
+/* Per-row text alignment: alternates left/right to create the zigzag effect */
 .row-1-info { justify-content: flex-start; padding-left: 20%; }
 .row-2-info { justify-content: flex-end; padding-right: 20%; }
 .row-3-info { justify-content: flex-start; padding-left: 20%; }
-
+ 
+/* Shared styling for image containers (grey placeholder background, rounded corners) */
 .image-box {
-    background-color: #b5b5b5;
-    border-radius: 12px;
-    position: relative;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  background-color: #b5b5b5;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
-
-.row-1-img{
-    background-image: url('bird2.jpg');
-    height: 120px;
-    width: 100%;
-    max-width: 250px;
+ 
+/* Row 1 image box: fixed height, capped width */
+.row-1-img {
+  background-image: url('bird2.jpg');
+  height: 120px;
+  width: 100%;
+  max-width: 250px;
 }
- .row-2-img{
-    background-image: url('bird3.jpg');
-    height: 120px;
-    width: 100%;
-    max-width: 250px;
-}
-  .row-3-img {
-    background-image: url('birdlocation.jpg');
-    background-position: center right;
-    height: 120px;
-    width: 100%;
-    max-width: 250px;
-}
-
+ 
+/* Row 2 image box: fixed height, capped width */
 .row-2-img {
-    justify-self: end;
+  background-image: url('bird3.jpg');
+  height: 120px;
+  width: 100%;
+  max-width: 250px;
 }
-
+ 
+/* Row 3 image box: fixed height, capped width, image positioned to the right */
+.row-3-img {
+  background-image: url('birdlocation.jpg');
+  background-position: center right;
+  height: 120px;
+  width: 100%;
+  max-width: 250px;
+}
+ 
+/* Push the row 2 image to the right side of its grid cell (creates the zigzag) */
+.row-2-img {
+  justify-self: end;
+}
+ 
+/* Bottom section: two equal-width columns for the closing photo pair */
 .bottom-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
 }
-
+ 
+/* Square photo boxes in the bottom grid */
 .square-box {
-    aspect-ratio: 1 / 1;
-    width: 100%;
-    max-width: 250px;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 250px;
 }
-
+ 
+/* Push the last square photo to the right side of its grid cell */
 .square-box:last-child {
-    justify-self: end;
+  justify-self: end;
 }
-
+ 
+/* Label styling for placeholder boxes (currently unused in the HTML, kept for reference) */
 .placeholder-label {
-    color: #444444;
-    font-size: 0.85rem;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    pointer-events: none;
-    opacity: 0.4;
+  color: #444444;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  pointer-events: none;
+  opacity: 0.4;
 }
-
+ 
+/* Actual <img> elements fill their parent .image-box completely, cropping to fit */
 .actual-img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-
+ 
+/* Responsive layout for small screens (phones): stack everything into a single column */
 @media (max-width: 600px) {
-    .zigzag-grid, .bottom-grid {
-        grid-template-columns: 1fr;
-        justify-items: center;
-    }
-    .row-2-img, .square-box:last-child {
-        justify-self: center;
-    }
-    .info-box {
-        padding: 10px 0;
-        justify-content: center !important;
-    }
+  .zigzag-grid, .bottom-grid {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  .row-2-img, .square-box:last-child {
+    justify-self: center;
+  }
+  .info-box {
+    padding: 10px 0;
+    justify-content: center !important;
+  }
 }

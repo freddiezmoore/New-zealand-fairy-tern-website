@@ -11,73 +11,56 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <!-- Top navigation bar with links to other pages on the site -->
   <nav class="top-nav">
-    <!-- Note: these use local "file:///" paths, which only work on this computer.
-         For a real website (or if hosted online), these should be relative paths
-         like "where.html" and "effortsonhelping.html" instead. -->
     <a href="where.html" class="nav-link">Where they're located</a>
     <a href="effortsonhelping.html" class="nav-link">Efforts on helping</a>
   </nav>
-
   <!-- Top banner/hero section with background image and page heading -->
   <header class="banner-section">
     <!-- Empty div likely used as a background image layer via CSS -->
     <div class="banner-image-layer"></div>
     <h1 class="main-title">New Zealand Fairy Tern</h1>
   </header>
-
   <!-- Main content area of the page -->
   <main class="content-wrapper">
-
     <!-- Zigzag layout section: alternates images and text info blocks -->
-    <section class="zigzag-grid">
-
+    <div class="zigzag-grid">
       <!-- Row 1: image on one side -->
       <div class="image-box row-1-img">
         <img src="bird2.jpg" alt="New Zealand fairy tern" class="actual-img">
       </div>
-
       <!-- Row 1: intro text about the species (name, rarity, population) -->
       <div class="info-box row-1-info">
         The New Zealand fairy tern or tara-iti (Sternula nereis davisae) is a subspecies of the fairy tern
         endemic to New Zealand. It is New Zealand's rarest native breeding bird, with about 40 individuals left in the wild.
       </div>
-
       <!-- Row 2: text about threats to the species -->
       <div class="info-box row-2-info">
         It is threatened by introduced predators, extreme storms and tides, beach activity, and waterfront development.
       </div>
-
       <!-- Row 2: image -->
       <div class="image-box row-2-img">
         <img src="bird3.jpg" alt="New Zealand fairy tern" class="actual-img">
       </div>
-
       <!-- Row 3: map image showing nesting locations -->
       <div class="image-box row-3-img">
         <img src="birdlocation.jpg" alt="Map showing where fairy terns live" class="actual-img">
       </div>
-
       <!-- Row 3: text describing nesting locations -->
       <div class="info-box row-3-info">
         It nests at four coastal locations between Whangārei and Auckland in the North Island.
       </div>
-
-    </section>
-
+    </div>
     <!-- Bottom section: simple grid of two square photos -->
-    <section class="bottom-grid">
+    <div class="bottom-grid">
       <div class="image-box square-box">
         <img src="bird4.jpg" alt="New Zealand fairy tern" class="actual-img">
       </div>
       <div class="image-box square-box">
         <img src="bird5.jpg" alt="New Zealand fairy tern" class="actual-img">
       </div>
-    </section>
-
+    </div>
   </main>
-
 </body>
 </html>
