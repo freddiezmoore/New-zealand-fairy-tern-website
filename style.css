@@ -76,33 +76,34 @@ body {
  
 /* Centered content column with a max width, used to wrap the main page content */
 .content-wrapper {
-  max-width: 800px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px 40px 20px;
+  padding: 0 40px 40px 40px;
 }
  
 /* Two-column grid used for the alternating image/text "zigzag" layout */
 .zigzag-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  column-gap: 40px;
-  row-gap: 30px;
+  column-gap: 60px;
+  row-gap: 40px;
   align-items: center;
-  margin-bottom: 40px;
+  margin-bottom: 50px;
 }
  
 /* Shared styling for the text blocks in the zigzag layout */
 .info-box {
-  font-size: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
   display: flex;
   align-items: center;
   justify-content: center;
 }
  
 /* Per-row text alignment: alternates left/right to create the zigzag effect */
-.row-1-info { justify-content: flex-start; padding-left: 20%; }
-.row-2-info { justify-content: flex-end; padding-right: 20%; }
-.row-3-info { justify-content: flex-start; padding-left: 20%; }
+.row-1-info { justify-content: flex-start; padding-left: 40px; }
+.row-2-info { justify-content: flex-end; padding-right: 40px; }
+.row-3-info { justify-content: flex-start; padding-left: 40px; }
  
 /* Shared styling for image containers (grey placeholder background, rounded corners) */
 .image-box {
@@ -118,26 +119,28 @@ body {
 /* Row 1 image box: fixed height, capped width */
 .row-1-img {
   background-image: url('bird2.jpg');
-  height: 120px;
+  height: 220px;
   width: 100%;
-  max-width: 250px;
+  max-width: 420px;
 }
  
 /* Row 2 image box: fixed height, capped width */
 .row-2-img {
   background-image: url('bird3.jpg');
-  height: 120px;
+  height: 220px;
   width: 100%;
-  max-width: 250px;
+  max-width: 420px;
+  justify-self: end;
 }
+
  
 /* Row 3 image box: fixed height, capped width, image positioned to the right */
 .row-3-img {
   background-image: url('birdlocation.jpg');
   background-position: center right;
-  height: 120px;
+  height: 220px;
   width: 100%;
-  max-width: 250px;
+  max-width: 420px;
 }
  
 /* Push the row 2 image to the right side of its grid cell (creates the zigzag) */
@@ -156,7 +159,7 @@ body {
 .square-box {
   aspect-ratio: 1 / 1;
   width: 100%;
-  max-width: 250px;
+  max-width: 420px;
 }
  
 /* Push the last square photo to the right side of its grid cell */
