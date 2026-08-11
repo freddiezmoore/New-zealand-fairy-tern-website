@@ -7,7 +7,7 @@
  
 /* Base page styling: font, colors, and minimum full-height */
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Arial black", sans-serif;
   background-color: #ffffff;
   color: #000000;
   min-height: 100vh;
